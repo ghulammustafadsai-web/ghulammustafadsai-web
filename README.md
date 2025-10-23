@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ghulam Mustafa</h1>
 <h3 align="center">An aspiring Data Scientist and AI enthusiast passionate about uncovering insights through data</h3>
-<img align="right" alt="Data Representation" width="400" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKLQTbM3H2Mix3AZvbzMyCwHfA9On59KQpU_OayPt_KICmU0BkKwZfI0oSkSJUd2lkKJI&usqp=CAU">
+<img align="right" alt="Data Representation" width="400" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCUlHMFVeIEbWKfQ1YTTWmPaUQ9DCK_E8RtIlxhSM4vw8JMWYXj46_KCs&s">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ghulammustafadsai-web&label=Profile%20views&color=0e75b6&style=flat" alt="ghulammustafadsai-web" /> </p>
 
